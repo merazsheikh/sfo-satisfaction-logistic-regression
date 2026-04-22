@@ -1,0 +1,8 @@
+.venv/
+.env
+.DS_Store
+*.tmp
+~$*.docx
+.Rhistory
+.RData
+.Rproj.user
